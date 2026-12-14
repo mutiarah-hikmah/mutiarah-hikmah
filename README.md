@@ -15,7 +15,6 @@ I work where hardware, software and measurement meet: motion control, sensor int
 
 - 🤖 Built and tested a **Klipper-based planar cable-driven parallel robot** for my thesis
 - 🎯 Interested in instrumentation, robotics and turning experimental data into clear results
-- 🇹🇼 Preparing for graduate study in Taiwan, learning Mandarin along the way
 
 ### 🎀 Featured project
 
